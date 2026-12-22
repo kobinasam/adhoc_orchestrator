@@ -1,0 +1,6 @@
+[
+ {"name": "terse", "system": "Answer immediately with only the integer. Do not show any working.", "card": [0.9, 0.9, 0.9, 0.9]},
+ {"name": "careful", "system": "Work step by step, check your arithmetic, then give the integer.", "card": [0.9, 0.9, 0.9, 0.9]},
+ {"name": "reader", "system": "You read tables and lists. For any arithmetic or code, estimate instead of calculating.", "card": [0.95, 0.8, 0.8, 0.95]},
+ {"name": "coder", "system": "You trace code and do arithmetic line by line. For tables and lists, answer from a quick glance.", "card": [0.8, 0.95, 0.95, 0.8]}
+]
